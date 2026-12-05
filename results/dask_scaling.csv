@@ -1,0 +1,6 @@
+verzija,vrijeme_s,ubrzanje_vs_numpy,isti_broj_anomalija
+"NumPy (sve u memoriji, 1 jezgro)",4.435,1.00,True
+"Dask, 1 radnik(a)",5.790,0.77,True
+"Dask, 2 radnik(a)",4.597,0.96,True
+"Dask, 4 radnik(a)",4.124,1.08,True
+"Dask, 8 radnik(a)",4.569,0.97,True

@@ -1,0 +1,22 @@
+timeit (najbolje od 3): 0.862 s, n=50000, w=100
+
+         349365 function calls in 1.064 seconds
+
+   Ordered by: cumulative time
+   List reduced from 13 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.011    0.011    1.064    1.064 C:\Users\Korisnik\Downloads\mini-projekat-4\mini-projekat-4\src\pipeline.py:59(detect_py)
+        1    0.082    0.082    1.032    1.032 C:\Users\Korisnik\Downloads\mini-projekat-4\mini-projekat-4\src\pipeline.py:44(rolling_zscore_py)
+    49901    0.743    0.000    0.762    0.000 C:\Users\Korisnik\Downloads\mini-projekat-4\mini-projekat-4\src\pipeline.py:37(std_py)
+    49901    0.171    0.000    0.179    0.000 C:\Users\Korisnik\Downloads\mini-projekat-4\mini-projekat-4\src\pipeline.py:30(mean_py)
+        1    0.000    0.000    0.018    0.018 C:\Users\Korisnik\Downloads\mini-projekat-4\mini-projekat-4\src\pipeline.py:55(count_anomalies_py)
+        1    0.000    0.000    0.018    0.018 {built-in method builtins.sum}
+       51    0.011    0.000    0.018    0.000 C:\Users\Korisnik\Downloads\mini-projekat-4\mini-projekat-4\src\pipeline.py:56(<genexpr>)
+    99803    0.016    0.000    0.016    0.000 {built-in method builtins.len}
+    49901    0.010    0.000    0.010    0.000 {built-in method math.sqrt}
+    49901    0.010    0.000    0.010    0.000 {method 'append' of 'list' objects}
+    49901    0.008    0.000    0.008    0.000 {built-in method builtins.abs}
+        1    0.003    0.003    0.003    0.003 {built-in method numpy.array}
+
+

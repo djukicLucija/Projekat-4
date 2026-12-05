@@ -1,0 +1,5 @@
+numpy>=1.26
+matplotlib>=3.8
+dask>=2024.1
+numba>=0.59
+py-spy>=0.3
